@@ -10,11 +10,11 @@ We treat trading cards like high-integrity data: every listing uses exact-item f
 
 ## Public Open Source & Open Data
 
-| Repository | CI | License | What It Provides |
-| --- | --- | --- | --- |
-| [**`meltoniallc/echo-dag`**](https://github.com/meltoniallc/echo-dag) | [![CI](https://github.com/meltoniallc/echo-dag/actions/workflows/ci.yml/badge.svg)](https://github.com/meltoniallc/echo-dag/actions/workflows/ci.yml) | MIT | Zero-dependency Python 3.10+ 4-layer content-addressed Merkle DAG (`L0`→`L3`), static prompt-injection quarantine, and submodular 4–5× skill fusion for AI coding agents. |
-| [**`meltoniallc/pre-merge-gate`**](https://github.com/meltoniallc/pre-merge-gate) | [![CI](https://github.com/meltoniallc/pre-merge-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/meltoniallc/pre-merge-gate/actions/workflows/ci.yml) | MIT | Zero-dependency Python 3.10+ read-only pre-merge gate: commit/tree-SHA verified local CI receipts, real runner/step checks, and branch-protection verification via `gh api`. |
-| [**`meltoniallc/spurs-open-data`**](https://github.com/meltoniallc/spurs-open-data) | [![CI](https://github.com/meltoniallc/spurs-open-data/actions/workflows/ci.yml/badge.svg)](https://github.com/meltoniallc/spurs-open-data/actions/workflows/ci.yml) | CC-BY-4.0 | Open San Antonio Spurs basketball card dataset: 7,090 printings across 211 releases, Ghost Index dossiers (9 published cases + 1 candidate), 476-term Hobby Atlas glossary, OpenAPI 3.1 spec, and RSS/JSON feeds. |
+| Repository | CI | Release | License | What It Provides |
+| --- | --- | --- | --- | --- |
+| [**`meltoniallc/echo-dag`**](https://github.com/meltoniallc/echo-dag) | [![CI](https://github.com/meltoniallc/echo-dag/actions/workflows/ci.yml/badge.svg)](https://github.com/meltoniallc/echo-dag/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/meltoniallc/echo-dag)](https://github.com/meltoniallc/echo-dag/releases/latest) | MIT | Zero-dependency Python 3.10+ 4-layer content-addressed Merkle DAG (`L0`→`L3`), static prompt-injection quarantine, and submodular 4–5× skill fusion for AI coding agents. |
+| [**`meltoniallc/pre-merge-gate`**](https://github.com/meltoniallc/pre-merge-gate) | [![CI](https://github.com/meltoniallc/pre-merge-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/meltoniallc/pre-merge-gate/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/meltoniallc/pre-merge-gate)](https://github.com/meltoniallc/pre-merge-gate/releases/latest) | MIT | Zero-dependency Python 3.10+ read-only pre-merge gate: commit/tree-SHA verified local CI receipts, real runner/step checks, and branch-protection verification via `gh api`. |
+| [**`meltoniallc/spurs-open-data`**](https://github.com/meltoniallc/spurs-open-data) | [![CI](https://github.com/meltoniallc/spurs-open-data/actions/workflows/ci.yml/badge.svg)](https://github.com/meltoniallc/spurs-open-data/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/meltoniallc/spurs-open-data)](https://github.com/meltoniallc/spurs-open-data/releases/latest) | CC-BY-4.0 | Open San Antonio Spurs basketball card dataset: 7,090 printings across 211 releases, Ghost Index dossiers (9 published cases + 1 candidate), 476-term Hobby Atlas glossary, OpenAPI 3.1 spec, and RSS/JSON feeds. |
 
 ### Highlights
 
